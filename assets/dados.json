@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "produto": "Kit Instance Morango Irresistível",
+    "marca": "Eudora",
+    "categoria": "Kits para presente",
+    "preco": 69.9,
+    "descricao": "Creme hidratante 75 ml e body splash 75 ml.",
+    "imagem": "assets/imagens/produto-01.webp"
+  },
+  {
+    "id": 2,
+    "produto": "Combo Lily Acetinado",
+    "marca": "O Boticário",
+    "categoria": "Cuidados corporais",
+    "preco": 159.9,
+    "descricao": "Creme acetinado 250 g e refil 200 g.",
+    "imagem": "assets/imagens/produto-02.webp"
+  },
+  {
+    "id": 3,
+    "produto": "Kit Siàge Nutri Diamond",
+    "marca": "Eudora",
+    "categoria": "Cabelos",
+    "preco": 249.9,
+    "descricao": "Shampoo, máscara, condicionador, bruma e óleo.",
+    "imagem": "assets/imagens/produto-03.webp"
+  },
+  {
+    "id": 4,
+    "produto": "Kit Floratta Red",
+    "marca": "O Boticário",
+    "categoria": "Kits para presente",
+    "preco": 89.9,
+    "descricao": "Loção corporal 75 ml e body spray 100 ml.",
+    "imagem": "assets/imagens/produto-04.webp"
+  },
+  {
+    "id": 5,
+    "produto": "Kit Cuide-se Bem Pessegura",
+    "marca": "O Boticário",
+    "categoria": "Kits para presente",
+    "preco": 59.9,
+    "descricao": "Body splash 60 ml e creme para mãos 45 g.",
+    "imagem": "assets/imagens/produto-05.webp"
+  },
+  {
+    "id": 6,
+    "produto": "Kit Siàge Nutri Rosé",
+    "marca": "Eudora",
+    "categoria": "Cabelos",
+    "preco": 189.9,
+    "descricao": "Shampoo, máscara, condicionador e leave-in.",
+    "imagem": "assets/imagens/produto-06.webp"
+  },
+  {
+    "id": 7,
+    "produto": "Kit Malbec",
+    "marca": "O Boticário",
+    "categoria": "Kits para presente",
+    "preco": 219.9,
+    "descricao": "Fragrância Malbec, shower gel e loção corporal.",
+    "imagem": "assets/imagens/produto-07.webp"
+  },
+  {
+    "id": 8,
+    "produto": "Kit Kiss Me Cabernet",
+    "marca": "Eudora",
+    "categoria": "Kits para presente",
+    "preco": 129.9,
+    "descricao": "Fragrância Kiss Me Cabernet e loção perfumada 100 ml.",
+    "imagem": "assets/imagens/produto-08.webp"
+  },
+  {
+    "id": 9,
+    "produto": "Kit Nativa SPA Ameixa Negra",
+    "marca": "O Boticário",
+    "categoria": "Cuidados corporais",
+    "preco": 179.9,
+    "descricao": "Body splash 200 ml, loção 400 ml e creme.",
+    "imagem": "assets/imagens/produto-09.webp"
+  },
+  {
+    "id": 10,
+    "produto": "Kit Impression",
+    "marca": "Eudora",
+    "categoria": "Kits para presente",
+    "preco": 99.9,
+    "descricao": "Gel creme pós-barba 75 g e body spray 100 ml.",
+    "imagem": "assets/imagens/produto-10.webp"
+  },
+  {
+    "id": 11,
+    "produto": "Kit Lily Sabonete e Creme",
+    "marca": "O Boticário",
+    "categoria": "Kits para presente",
+    "preco": 99.9,
+    "descricao": "Sabonete líquido 100 ml e creme acetinado 75 g.",
+    "imagem": "assets/imagens/produto-11.jpeg"
+  },
+  {
+    "id": 12,
+    "produto": "Kit Siàge Resgate Imediato",
+    "marca": "Eudora",
+    "categoria": "Cabelos",
+    "preco": 229.9,
+    "descricao": "Shampoo, condicionador, máscara, spray e sérum.",
+    "imagem": "assets/imagens/produto-12.jpeg"
+  },
+  {
+    "id": 13,
+    "produto": "Kit Siàge Acelera o Crescimento",
+    "marca": "Eudora",
+    "categoria": "Cabelos",
+    "preco": 179.9,
+    "descricao": "Shampoo, condicionador, máscara e tônico capilar.",
+    "imagem": "assets/imagens/produto-13.webp"
+  },
+  {
+    "id": 14,
+    "produto": "Duo Siàge Ultra Bond Reset",
+    "marca": "Eudora",
+    "categoria": "Cabelos",
+    "preco": 89.9,
+    "descricao": "Shampoo 250 ml e condicionador 200 ml.",
+    "imagem": "assets/imagens/produto-14.webp"
+  },
+  {
+    "id": 15,
+    "produto": "Uomini Desodorante Colônia",
+    "marca": "O Boticário",
+    "categoria": "Perfumaria",
+    "preco": 149.9,
+    "descricao": "Fragrância Uomini.",
+    "imagem": "assets/imagens/produto-15.webp"
+  },
+  {
+    "id": 16,
+    "produto": "Duo Body Spray Eudora e Lyra",
+    "marca": "Eudora",
+    "categoria": "Perfumaria",
+    "preco": 79.9,
+    "descricao": "Dois body sprays de 100 ml.",
+    "imagem": "assets/imagens/produto-16.webp"
+  }
+]

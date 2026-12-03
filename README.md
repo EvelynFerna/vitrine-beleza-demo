@@ -1,0 +1,2 @@
+# Vitrine de Beleza — demonstração
+Abra esta pasta no VS Code e execute index.html com Live Server. Não precisa de Node.js. Edite assets/dados.json para alterar nomes, preços numéricos e descrições. As imagens fornecidas estão em assets/imagens. Todos os valores são ilustrativos. Não há pagamentos, login, pedidos reais ou vínculo com Mercado Livre. Favoritos e carrinho funcionam durante a sessão da página. Preserve o projeto antigo em outra pasta.
